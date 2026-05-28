@@ -1,4 +1,4 @@
-public class Edge {  // edge classında vertex1 vertex2 (v , w) ve en son olarak da weight
+public class Edge implements Comparable<Edge>{  // edge classında vertex1 vertex2 (v , w) ve en son olarak da weight
     public int v , w ;
     public double weight ;
 
